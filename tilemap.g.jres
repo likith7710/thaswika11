@@ -1,0 +1,13 @@
+{
+    "tile1": {
+        "data": "hwQQABAAAADh7u7u7u4eEeHu7u7u7h4R4e7u7u7uHhHh7q6qqqoaEeHurqqqqvr/4e6uqqqq+lXhrhqqIqL6VeGuqqqqolpV4a6jWqqiWlXhrqqqqqJaVeGuGqoiovpV4e6uqqqq+lXh7q6qqqr6/+HurqqqqhoR4e7u7u7uHhHh7u7u7u4eEQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
